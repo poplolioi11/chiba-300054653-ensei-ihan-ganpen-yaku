@@ -2,14 +2,15 @@
   "frames": 67,
   "layout_regions": 2037,
   "units": 1468,
-  "marked_groups": 5,
+  "marked_groups": 280,
   "gap_signs": 0,
-  "annotation_rows": 207,
+  "annotation_rows": 275,
   "figure_columns": 223,
   "marginalia_rows": 19,
   "reading_frames": 64,
   "reading_units": 1468,
   "continuous_lines": 1468,
   "observed_units": 1468,
-  "pdf_pages": 65
+  "pdf_pages": 65,
+  "decisions": 1044
 }

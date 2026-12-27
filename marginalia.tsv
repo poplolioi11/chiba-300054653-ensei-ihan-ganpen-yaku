@@ -1,20 +1,20 @@
 frame	side	source	x	y	w	h	note	image
 003	L	layout	528	261	75	60	第十欄上方有小字。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00002.tif/full/4600,/0/default.jpg
-003		frame					右面空白，藍號60639、紫框印眼科教室。左面天頭朱色大圓篆印上截，L10上書「腺」，線旁圈。左有透字，無版框。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00002.tif/full/4600,/0/default.jpg
-003		annotation					L10 線右有小圈，書眉另書腺。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00002.tif/full/4600,/0/default.jpg
+003		frame					右面留白，藍印60639，下紫框印「眼科教室」。左面有透字，無界格，上端朱圓篆印上半遭截，壓腦字。左十正文作「線」，旁小圈，欄上眉端另書「腺」，照分層記錄，不逕改正文。血脉神經下雙行夾註。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00002.tif/full/4600,/0/default.jpg
 004	R	layout	1398	219	78	78	第十一欄上方一小字。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00003.tif/full/4600,/0/default.jpg
 004	L	layout	474	255	126	90	第十、十一欄上方各一短行。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00003.tif/full/4600,/0/default.jpg
-004		frame					右天頭「顎」疑字。左天頭「腺下　倣之」，L10線旁圈。有背透。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00003.tif/full/4600,/0/default.jpg
-004		annotation					R11 蓋旁天頭顎或類字。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00003.tif/full/4600,/0/default.jpg
-006		frame					兩面各十二欄，左天頭褐斑，無框，有淡透字。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00005.tif/full/4600,/0/default.jpg
+004		frame					左右無界，背面墨跡透出，右上中縫旁透印。右十一欄上眉端另書「顎」，左十線字旁小圈，眉端雙行「腺下｜倣之」，與第三幅線旁圈及眉端腺相對應。左四然レ下合字照錄。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00003.tif/full/4600,/0/default.jpg
+006		frame					兩面各十二欄，無框，有淡透字。左天頭第六欄上褐斑。左九小字兩行。左四、五合字下近メ形，兩處形同。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00005.tif/full/4600,/0/default.jpg
 010	R	layout	1455	273	84	84	第十欄上方極小墨字。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00009.tif/full/4600,/0/default.jpg
-010		frame					R10天頭小書トナル，L02線旁補腺。兩面有透字。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00009.tif/full/4600,/0/default.jpg
+010		frame					兩面各十二欄。右十凝字上方眉註「トナル」。左二線右小字「腺」，下有小字雙行。左五起亦有夾注。隔葉淡字不錄。右十、十一及左十一可見斜交似メ者，或為シテ合書，照形暫存。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00009.tif/full/4600,/0/default.jpg
+019		annotation					L06 〖靱〗　左上廿下口有長豎，右刃近又形，疑靱，與上欄軟形有別。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00018.tif/full/4600,/0/default.jpg
 025	R	layout	2064	273	93	105	第二欄上方二小字。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00024.tif/full/4600,/0/default.jpg
-025		frame					R02天頭「圓輪」，首欄雙行小字。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00024.tif/full/4600,/0/default.jpg
+025		frame					R02「其」上書眉細字「円輪」，上方淡直痕。R01雙行小註，R07「物」右下二短橫，左下レ形，下一「此」右一短橫，再下另「此」，只記形位。兩面透字。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00024.tif/full/4600,/0/default.jpg
 032	R	layout	1704	252	84	99	第七欄上方一小字。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00031.tif/full/4600,/0/default.jpg
-032		frame					R07天頭「前」下有點，後字旁圈點。R06長雙註到欄底。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00031.tif/full/4600,/0/default.jpg
+032		frame					右七眉端「前。」對後字旁小圈，原欄照錄後。右六、七雙行小註跨欄。句中數處長捺，暫以〖く〗摹形，非判定假名或重文。左六及十二寸形依形保留。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00031.tif/full/4600,/0/default.jpg
 040	R	layout	1572	258	96	93	第九欄上有一小字。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00039.tif/full/4600,/0/default.jpg
-040		frame					右葉第九行上方別書「〖叢〗」，膜旁有小圈。左葉末行僅二字，以下空白。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00039.tif/full/4600,/0/default.jpg
-040		annotation					R09 膜上圈點或與天頭字相應。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00039.tif/full/4600,/0/default.jpg
+040		frame					無欄。右九行天頭另書「叢」（上業頭、下取），同欄「膜」右有小圈，或彼此相應，未據改正文。右十二「ニユク」右直線。左首「ホヒウス」首右末左有鉤線。左十僅ル及末折筆，下方與其左空白。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00039.tif/full/4600,/0/default.jpg
+043		annotation					R09 〖メ〗　行首交叉筆，或與上欄末ト連讀，存形待核。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00042.tif/full/4600,/0/default.jpg
+053		frame					無欄。右三「カタラクタ」、右九「氏」及其上疑字、右十二「カラウコマ」、左十「カタラクタ」皆有成對鉤線，依位置記此。左六「ラス」下為雙行小注，接「往年」。右葉天頭近紙緣見小方斑。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00052.tif/full/4600,/0/default.jpg
 059	L	layout	513	225	84	174	第十一欄上方有小字直行。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00058.tif/full/4600,/0/default.jpg
-059		frame					八至十四圖說，左葉十一行水晶液旁小圈，天頭書「疑硝子液」。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00058.tif/full/4600,/0/default.jpg
+059		frame					接圖說至第十四圖。左十一天頭有眉註「疑硝子液」，下方第一組「水」「晶」「液」三字右側各有小圈，左九末另有小「膜」。右七、左二、左十一部分A省中橫。右五假名有兩組鉤括，右七未見同形鉤括。	https://kokusho.nijl.ac.jp/api/iiif/300054653/v4/CBUL/CBUL-10253/CBUL-10253-00058.tif/full/4600,/0/default.jpg

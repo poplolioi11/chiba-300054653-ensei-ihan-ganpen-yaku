@@ -2,13 +2,13 @@
 
 《遠西醫範眼篇譯》是千葉大學附屬圖書館亥鼻分館藏的日本眼科譯本，卷首署「宇田川玄真 譯」。正文以漢字和片假名敘述視神經、眼瞼及眼球構造，後段以字母和數字逐項說明圖中所指。這些標記可供對照醫學圖說、譯語和日本蘭學文獻。
 
-一冊 67 幅均可定位原圖，提供逐欄本、閱讀本、TXT、JSON、TSV、TEI XML 與 PDF。AI 初錄，尚未逐欄回圖覆核。疑讀另標，未經人工全文校訂。
+一冊 67 幅均可定位原圖，提供逐欄本、閱讀本、TXT、JSON、TSV、TEI XML 與 PDF。兩份獨立 AI 讀稿經逐欄回圖裁定，附校訂紀錄。疑讀另標，未經人工全文校訂。
 
 Ensei ihan ganpen yaku is a Japanese translation on the eye held at the Inohana Branch of Chiba University Library. The opening credits Udagawa Genshin as translator. The text combines kanji and katakana to discuss the optic nerve, eyelids and structure of the eye. A key with letters and numbers provides evidence for the study of medical illustration, translation and Dutch learning in Japan.
 
-All 67 frames link to their images. The release includes column and reading editions in TXT, JSON, TSV, TEI XML and PDF. Initial AI transcription, pending image review. Doubtful readings are marked. No full human collation.
+All 67 frames link to their images. The release includes column and reading editions in TXT, JSON, TSV, TEI XML and PDF. Two independent AI readings checked against the image, with a decision log. Doubtful readings are marked. No full human collation.
 
-**v0.1.0** · [本版下載](https://github.com/poplolioi11/chiba-300054653-ensei-ihan-ganpen-yaku/releases/tag/v0.1.0) · [書誌](https://kokusho.nijl.ac.jp/biblio/300054653) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300054653/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300054653-ensei-ihan-ganpen-yaku)
+**v0.2.0** · [本版下載](https://github.com/poplolioi11/chiba-300054653-ensei-ihan-ganpen-yaku/releases/tag/v0.2.0) · [書誌](https://kokusho.nijl.ac.jp/biblio/300054653) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300054653/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300054653-ensei-ihan-ganpen-yaku)
 
 ## 閱讀與查證 · Reading and verification
 
@@ -30,20 +30,20 @@ The title and translator appear on 003L. The figure key runs from 056L04 through
 
 - [版面索引](regions.tsv) 列各幅的圖像區域。x、y 自左上起算，w、h 為寬及高，按 view_width、view_height 與原圖尺寸的比例換算。observed_index 為獨立版面觀察順序。邊界是估計值。
 - The region index gives estimated rectangles in pixels on scaled views. It does not supply individual character coordinates.
-- [small-text.tsv](small-text.tsv) 列 181 段欄內成對的〔 〕，包括小標題、夾注及小字。夾注及假名保留原錄。start、end 以逐欄原字串 Unicode 碼位從零起算，含括號，終點不含。depth 1 為最外層，2 為其內的註記。欄內位置與讀序不推定為單字座標。
+- [small-text.tsv](small-text.tsv) 列 206 段欄內成對的〔 〕，包括小標題、夾注及小字。夾注及假名保留原錄。start、end 以逐欄原字串 Unicode 碼位從零起算，含括號，終點不含。depth 1 為最外層，2 為其內的註記。欄內位置與讀序不推定為單字座標。
 - This index covers paired brackets within a column, including short headings and annotations. Interlinear notes and kana retain their original readings. The offsets include the brackets and count Unicode code points from zero with an exclusive end. Nested notes have greater depth. Column positions do not specify individual glyph coordinates.
 
 ## 檔案與限制 · Files and limitations
 
 - [book.json](book.json) 與 [columns.tsv](columns.tsv) 保存逐欄文字。[book.tei.xml](book.tei.xml) 以 pb 標幅、ab 標欄或項目、hi 標欄內成對的〔 〕、unclear 標暫讀、gap 標未辨。XML 已解析及核對字串，未作專門 TEI schema 認證。
-- [uncertainty.tsv](uncertainty.tsv) 索引 5 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 207 則逐幅說明，兩表可重疊，不可相加為錯字數。
+- [uncertainty.tsv](uncertainty.tsv) 索引 280 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 275 則逐幅說明，兩表可重疊，不可相加為錯字數。
 - [frames.tsv](frames.tsv) links each IIIF canvas and the source image used for review. SHA-256 values describe those image bytes. [statistics.json](statistics.json) counts marked spans and notes separately.
-- 初錄版尚無覆核訂正表。 This initial edition has no review log.
+- [changes.json](changes.json) 列逐題處理與圖像定位，含保留及待核。對讀[初錄版](https://github.com/poplolioi11/chiba-300054653-ensei-ihan-ganpen-yaku/tree/v0.1.0)。 The review log records editorial decisions, including unchanged and unresolved readings.
 - JSON and TSV retain the marked columns. TEI XML was parsed and checked against them without a formal TEI schema validation. The uncertainty index counts marked spans from offset zero within each column. Frame notes may overlap with those spans. Neither count measures errors.
 
 ## Methods
 
-<p>AI 依影像逐幅初錄。按幅、面、直欄轉錄，保留漢字、片假名、原書圈點和圖說字母。小字與眉註另記，透字不併入正文。</p><p>Initial AI transcription from the images. The transcription follows each opening, side and column and retains kanji, katakana, circles and figure labels. Smaller script and marginalia are distinguished from body text. Show-through is excluded.</p>
+<p>兩份獨立 AI 讀稿分開封存，逐幅對照原圖，保留校記與疑讀。按幅、面、直欄轉錄，保留漢字、片假名、原書圈點和圖說字母。小字與眉註另記，透字不併入正文。</p><p>Two independent AI readings were checked against the scans. Decisions and uncertainties are recorded. The transcription follows each opening, side and column and retains kanji, katakana, circles and figure labels. Smaller script and marginalia are distinguished from body text. Show-through is excluded.</p>
 
 ## Notes
 
@@ -53,6 +53,6 @@ The title and translator appear on 003L. The figure key runs from 056L04 through
 
 ## 引用和訂正 · Citation and corrections
 
-曲宸宇（Chen-Yu Chu）整理。Chu, Chen-Yu (2026). *《遠西醫範眼篇譯》（宇田川玄真譯，千葉大學附屬圖書館亥鼻分館，國書 300054653） / Ensei ihan ganpen yaku — A Japanese Translation on the Eye with a Key to Illustrations*. v0.1.0. GitHub. https://github.com/poplolioi11/chiba-300054653-ensei-ihan-ganpen-yaku/releases/tag/v0.1.0
+曲宸宇（Chen-Yu Chu）整理。Chu, Chen-Yu (2026). *《遠西醫範眼篇譯》（宇田川玄真譯，千葉大學附屬圖書館亥鼻分館，國書 300054653） / Ensei ihan ganpen yaku — A Japanese Translation on the Eye with a Key to Illustrations*. v0.2.0. GitHub. https://github.com/poplolioi11/chiba-300054653-ensei-ihan-ganpen-yaku/releases/tag/v0.2.0
 
 請透過 [GitHub Issues](https://github.com/poplolioi11/chiba-300054653-ensei-ihan-ganpen-yaku/issues) 提供版本、幅欄、現讀、建議讀法與原圖依據。Use the version URL and column ID to report a correction. See [rights](LICENSE.md).
